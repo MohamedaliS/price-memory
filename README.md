@@ -1,5 +1,8 @@
 # Price Memory
 
+Canonical public product page:
+<https://flairmi.com/products/price-memory.html>
+
 Price Memory is a local grocery price tracker built as a single-page web app.
 You enter an item name, store, price, and date, and the browser stores the log
 in IndexedDB. Over time, the app builds a personal price history so you can
@@ -24,4 +27,4 @@ check whether a sale is actually below your usual price.
 
 The app is published from the repository root with GitHub Pages:
 
-`https://mohamedalis.github.io/price-memory/`
+`https://mohammedalisharafuddin.github.io/price-memory/`
